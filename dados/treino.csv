@@ -1,0 +1,325 @@
+mensagem,idioma,categoria
+Quero cancelar meu pedido,pt,cancelamento
+"Comprei errado, como cancelo antes de enviarem?",pt,cancelamento
+O botão de cancelar não aparece para mim,pt,cancelamento
+"Desisti da compra, ainda dá tempo?",pt,cancelamento
+"Cancelem por favor, encontrei mais barato em outra loja",pt,cancelamento
+Pedi o cancelamento ontem e o pedido foi enviado mesmo assim,pt,cancelamento
+Quero encerrar minha assinatura mensal,pt,cancelamento
+"Meu filho fez a compra sem querer, preciso anular",pt,cancelamento
+Consigo cancelar só um dos itens do pedido?,pt,cancelamento
+"Não quero mais o produto, podem suspender o envio",pt,cancelamento
+O vendedor não responde minha solicitação de cancelamento,pt,cancelamento
+Como faço para desistir da compra dentro de sete dias?,pt,cancelamento
+"Cliquei em comprar duas vezes, cancela um deles",pt,cancelamento
+A assinatura renovou sozinha e eu não queria mais,pt,cancelamento
+Vocês cancelaram minha compra sem me avisar,pt,cancelamento
+Preciso desfazer o pedido que acabei de fazer,pt,cancelamento
+Existe multa para cancelar?,pt,cancelamento
+Gostaria de cancelar a compra,pt,cancelamento
+Mudei de ideia sobre o pedido,pt,cancelamento
+Quero cancelar a assinatura do plano premium,pt,cancelamento
+Dá para cancelar depois que o pedido foi enviado?,pt,cancelamento
+"Comprei por engano, quero desfazer",pt,cancelamento
+"Não preciso mais do item, cancelem por gentileza",pt,cancelamento
+"O cancelamento foi recusado, por quê?",pt,cancelamento
+Pedi para cancelar e continuo recebendo atualizações do envio,pt,cancelamento
+Quero desistir do pedido porque demora demais,pt,cancelamento
+Como paro a renovação automática?,pt,cancelamento
+"Meu pedido foi cancelado sozinho, o que houve?",pt,cancelamento
+"Preciso cancelar hoje ainda, antes do envio",pt,cancelamento
+"Encerrar plano, não uso mais o serviço",pt,cancelamento
+Escolhi o endereço errado e prefiro cancelar tudo,pt,cancelamento
+Quero cancelar e comprar de novo com outra cor,pt,cancelamento
+I want to cancel my order,en,cancelamento
+"I bought the wrong item, can I cancel before it ships?",en,cancelamento
+There is no cancel button on my order page,en,cancelamento
+I changed my mind about this purchase,en,cancelamento
+Please cancel my monthly subscription,en,cancelamento
+I asked to cancel yesterday but it was shipped anyway,en,cancelamento
+"I ordered twice by mistake, please cancel one",en,cancelamento
+Is there a fee for cancelling?,en,cancelamento
+I'd like to cancel the purchase,en,cancelamento
+"I no longer need this item, please cancel it",en,cancelamento
+Can I still cancel after the order has shipped?,en,cancelamento
+How do I stop the automatic renewal?,en,cancelamento
+"My cancellation request was refused, why?",en,cancelamento
+You cancelled my order without telling me,en,cancelamento
+I bought this by accident and want to undo it,en,cancelamento
+"I don't use the service anymore, end my plan",en,cancelamento
+Não consigo entrar na minha conta,pt,conta_acesso
+Esqueci a senha e o e-mail de recuperação não chega,pt,conta_acesso
+Minha conta foi bloqueada sem aviso,pt,conta_acesso
+O código de verificação não chega no meu celular,pt,conta_acesso
+"Alguém trocou meu e-mail de cadastro, não fui eu",pt,conta_acesso
+Quero mudar o número de telefone do meu perfil,pt,conta_acesso
+O aplicativo fecha sozinho quando tento fazer login,pt,conta_acesso
+"Acho que invadiram minha conta, tem acesso de outra cidade",pt,conta_acesso
+Como eu excluo meu cadastro?,pt,conta_acesso
+Aparece usuário ou senha inválidos mas a senha está certa,pt,conta_acesso
+Troquei de celular e perdi o autenticador,pt,conta_acesso
+Preciso atualizar meu nome no cadastro,pt,conta_acesso
+O link para redefinir a senha expirou,pt,conta_acesso
+"Fiz duas contas sem querer, dá para juntar?",pt,conta_acesso
+Meu perfil sumiu depois da atualização do app,pt,conta_acesso
+Pede uma confirmação de identidade que nunca termina,pt,conta_acesso
+Não reconheço este login de ontem à noite,pt,conta_acesso
+O login não funciona desde ontem,pt,conta_acesso
+Minha senha não é aceita,pt,conta_acesso
+Não recebo o SMS com o código,pt,conta_acesso
+Fui desconectado e não consigo voltar,pt,conta_acesso
+Quero trocar o e-mail da minha conta,pt,conta_acesso
+O app não reconhece meu usuário,pt,conta_acesso
+Minha conta foi suspensa e não sei por quê,pt,conta_acesso
+Como ativo a verificação em duas etapas?,pt,conta_acesso
+Desejo apagar meus dados e fechar minha conta,pt,conta_acesso
+Recebi aviso de acesso de um aparelho desconhecido,pt,conta_acesso
+Não lembro qual e-mail usei no cadastro,pt,conta_acesso
+O reconhecimento facial falha toda vez que tento entrar,pt,conta_acesso
+Meu CPF já aparece cadastrado em outra conta,pt,conta_acesso
+A página de login fica carregando sem parar,pt,conta_acesso
+Como altero minha data de nascimento no perfil?,pt,conta_acesso
+I can't log in to my account,en,conta_acesso
+I forgot my password and the reset email never arrives,en,conta_acesso
+My account was locked without any warning,en,conta_acesso
+The verification code is not coming to my phone,en,conta_acesso
+Someone changed the email on my profile and it wasn't me,en,conta_acesso
+I think my account was hacked,en,conta_acesso
+How do I delete my account?,en,conta_acesso
+The password reset link has expired,en,conta_acesso
+The login page keeps loading forever,en,conta_acesso
+My password is not accepted,en,conta_acesso
+I'm not getting the text message with the code,en,conta_acesso
+I want to change the email on my account,en,conta_acesso
+My account was suspended and I don't know why,en,conta_acesso
+How do I turn on two-step verification?,en,conta_acesso
+I got an alert about a login from an unknown device,en,conta_acesso
+I can't remember which email I signed up with,en,conta_acesso
+Meu pedido era para ter chegado segunda e até agora nada,pt,entrega
+O rastreio está parado há seis dias em Cajamar,pt,entrega
+"Comprei um presente e a entrega atrasou, chega ainda esta semana?",pt,entrega
+"A transportadora diz que tentou entregar, mas eu estava em casa o dia todo",pt,entrega
+Consta como entregue mas ninguém aqui recebeu o pacote,pt,entrega
+Quando vai chegar minha encomenda? O prazo já venceu,pt,entrega
+O entregador deixou a caixa em outro prédio,pt,entrega
+"Preciso mudar o endereço de entrega, o pacote ainda não saiu",pt,entrega
+Faz duas semanas que espero o envio e o status não muda,pt,entrega
+O código de rastreamento que vocês mandaram não existe,pt,entrega
+Meu pacote foi devolvido ao centro de distribuição sem motivo,pt,entrega
+Dá para agendar a entrega para sábado?,pt,entrega
+Paguei frete expresso e está demorando mais que o normal,pt,entrega
+"Vieram só dois dos três itens, o outro foi enviado separado?",pt,entrega
+"O caminhão passou na minha rua e não parou, vai ter nova tentativa?",pt,entrega
+Não recebi nenhuma atualização sobre o envio desde a compra,pt,entrega
+"A previsão mudou de novo, já é a terceira vez",pt,entrega
+Atrasou de novo a entrega do meu pedido,pt,entrega
+O status diz em trânsito há dez dias,pt,entrega
+A encomenda foi entregue no endereço antigo,pt,entrega
+Vocês entregam em zona rural?,pt,entrega
+O motorista não encontrou minha casa e levou o pacote embora,pt,entrega
+Posso retirar o pedido em uma agência?,pt,entrega
+Não chegou nada ainda e já passou do prazo,pt,entrega
+Quem assinou o recebimento? Não fui eu nem ninguém da família,pt,entrega
+Meu vizinho recebeu a caixa dele e a minha não chegou,pt,entrega
+O envio está atrasado e preciso do item para uma viagem,pt,entrega
+"Coloquei o CEP errado, consigo corrigir antes do envio?",pt,entrega
+O pedido saiu do depósito mas nunca chegou na minha cidade,pt,entrega
+Por que o frete demora tanto para o Nordeste?,pt,entrega
+"Só recebi uma parte da compra, falta uma caixa",pt,entrega
+Podem deixar o pacote com o porteiro?,pt,entrega
+My package was supposed to arrive on Monday and it still isn't here,en,entrega
+Tracking hasn't been updated for a week,en,entrega
+It says delivered but I never got the parcel,en,entrega
+Can I change the shipping address before it leaves the warehouse?,en,entrega
+The courier left my box at the wrong building,en,entrega
+Where is my order? The estimated date has passed,en,entrega
+I paid for express shipping and it is late,en,entrega
+The tracking number you sent me does not work,en,entrega
+My order is late again,en,entrega
+The status has said in transit for ten days,en,entrega
+The parcel was delivered to my old address,en,entrega
+Can I pick up the package at a post office?,en,entrega
+Nobody at home signed for this delivery,en,entrega
+"Only part of my order arrived, one box is missing",en,entrega
+The delivery date keeps changing,en,entrega
+Could you leave the package with my neighbor?,en,entrega
+Fui cobrado duas vezes pela mesma compra,pt,pagamento
+Meu cartão foi recusado mas tem limite,pt,pagamento
+Paguei o boleto ontem e o pedido continua pendente,pt,pagamento
+O Pix saiu da minha conta e a compra não foi confirmada,pt,pagamento
+Posso parcelar em doze vezes?,pt,pagamento
+O cupom de desconto não funciona no carrinho,pt,pagamento
+Apareceu uma cobrança que eu não reconheço,pt,pagamento
+O valor final ficou maior que o anunciado,pt,pagamento
+Preciso da nota fiscal com CNPJ,pt,pagamento
+"O boleto venceu, vocês geram outro?",pt,pagamento
+Dá erro toda vez que coloco os dados do cartão,pt,pagamento
+Quero trocar a forma de pagamento para Pix,pt,pagamento
+As parcelas vieram com juros e era sem juros,pt,pagamento
+A segunda via do boleto não abre,pt,pagamento
+O QR code do Pix aparece como inválido,pt,pagamento
+Meu pagamento está em análise desde ontem,pt,pagamento
+Vocês aceitam dois cartões na mesma compra?,pt,pagamento
+O pagamento foi feito e o sistema não reconhece,pt,pagamento
+Fui cobrado a mais na fatura,pt,pagamento
+O cartão foi debitado mas a compra deu erro,pt,pagamento
+Qual o limite de parcelas sem juros?,pt,pagamento
+"Meu Pix foi enviado, segue o comprovante",pt,pagamento
+Não consigo gerar o boleto,pt,pagamento
+Tem desconto para pagamento à vista?,pt,pagamento
+O site não aceita meu cartão de débito,pt,pagamento
+A nota fiscal veio com o nome errado,pt,pagamento
+O cupom sumiu na hora de pagar,pt,pagamento
+Vieram duas cobranças no mesmo dia,pt,pagamento
+Paguei com saldo da carteira e o valor não foi abatido,pt,pagamento
+O preço mudou quando fui finalizar a compra,pt,pagamento
+Posso pagar metade no Pix e metade no cartão?,pt,pagamento
+O boleto foi pago em duplicidade,pt,pagamento
+I was charged twice for the same purchase,en,pagamento
+My card was declined but I have enough credit,en,pagamento
+I paid yesterday and the order is still pending,en,pagamento
+There is a charge I don't recognize,en,pagamento
+The discount code doesn't work at checkout,en,pagamento
+Can I pay in installments?,en,pagamento
+I need an invoice with my company details,en,pagamento
+The total was higher than the advertised price,en,pagamento
+The payment went through but the system doesn't show it,en,pagamento
+I was overcharged on my bill,en,pagamento
+My debit card is not accepted,en,pagamento
+Do you offer a discount for paying in cash?,en,pagamento
+I got two charges on the same day,en,pagamento
+The price changed at checkout,en,pagamento
+Can I split the payment between two cards?,en,pagamento
+The invoice has the wrong name on it,en,pagamento
+O fone chegou e só funciona de um lado,pt,produto_defeito
+A tela do celular veio trincada,pt,produto_defeito
+Liguei o liquidificador e saiu fumaça,pt,produto_defeito
+"Recebi o tamanho errado, pedi M e veio P",pt,produto_defeito
+A cor é totalmente diferente da foto do anúncio,pt,produto_defeito
+O carregador esquenta demais e para de carregar,pt,produto_defeito
+Veio faltando o parafuso para montar a estante,pt,produto_defeito
+"O produto parece usado, tem riscos na lateral",pt,produto_defeito
+A bateria do relógio não dura nem uma hora,pt,produto_defeito
+Mandaram um modelo que não é o que eu escolhi,pt,produto_defeito
+O teclado tem três teclas que não respondem,pt,produto_defeito
+Abri a caixa e o vaso estava quebrado,pt,produto_defeito
+A costura da mochila abriu no primeiro dia,pt,produto_defeito
+O aparelho não liga de jeito nenhum,pt,produto_defeito
+"Acho que o perfume é falsificado, o cheiro é outro",pt,produto_defeito
+O manual não veio e não consigo montar,pt,produto_defeito
+A máquina faz um barulho estranho e desliga sozinha,pt,produto_defeito
+O produto veio com defeito de fábrica,pt,produto_defeito
+O zíper da jaqueta quebrou na primeira vez que usei,pt,produto_defeito
+A câmera não foca e as fotos saem borradas,pt,produto_defeito
+"Veio um item trocado, não foi isso que comprei",pt,produto_defeito
+O som do alto-falante está chiando,pt,produto_defeito
+Chegou tudo amassado e a peça está torta,pt,produto_defeito
+A lâmpada queimou em dois dias,pt,produto_defeito
+O tecido é diferente do que estava na descrição,pt,produto_defeito
+O ventilador faz muito barulho e trepida,pt,produto_defeito
+Faltam peças dentro da caixa,pt,produto_defeito
+O tênis descolou a sola em uma semana,pt,produto_defeito
+A geladeira não gela,pt,produto_defeito
+Recebi um produto vencido,pt,produto_defeito
+A impressora não conecta de jeito nenhum,pt,produto_defeito
+O brinquedo veio sem as pilhas prometidas no anúncio,pt,produto_defeito
+The headphones only work on one side,en,produto_defeito
+The screen arrived cracked,en,produto_defeito
+"I got the wrong size, I ordered a medium",en,produto_defeito
+The blender started smoking when I turned it on,en,produto_defeito
+The item looks used and has scratches on it,en,produto_defeito
+The battery dies in less than an hour,en,produto_defeito
+The device does not turn on at all,en,produto_defeito
+There are missing parts in the box,en,produto_defeito
+The product has a factory defect,en,produto_defeito
+The camera is blurry and won't focus,en,produto_defeito
+I received a completely different item,en,produto_defeito
+The speaker makes a crackling noise,en,produto_defeito
+The fabric is not what the description said,en,produto_defeito
+The fan is really loud and shakes,en,produto_defeito
+The shoes fell apart after one week,en,produto_defeito
+The color is nothing like the picture,en,produto_defeito
+Devolvi o produto há dez dias e o dinheiro ainda não caiu,pt,reembolso
+Quero meu dinheiro de volta,pt,reembolso
+O estorno não apareceu na fatura do cartão,pt,reembolso
+Quanto tempo leva para o reembolso cair na conta?,pt,reembolso
+Vocês confirmaram a devolução mas não recebi o valor,pt,reembolso
+Recebi só metade do valor que paguei de volta,pt,reembolso
+O vendedor aprovou o reembolso e nada aconteceu,pt,reembolso
+Prefiro receber de volta no Pix em vez de crédito na loja,pt,reembolso
+"Já enviei a etiqueta de devolução, quando vocês me ressarcem?",pt,reembolso
+O valor do frete não foi incluído na restituição,pt,reembolso
+Meu estorno está em análise faz quinze dias,pt,reembolso
+Me prometeram a devolução do valor em cinco dias úteis e já passou,pt,reembolso
+Como acompanho o andamento do meu reembolso?,pt,reembolso
+"Usei um cupom na compra, vou receber o total de volta?",pt,reembolso
+O banco disse que não existe nenhum estorno em meu nome,pt,reembolso
+Quero ser reembolsado porque o item nunca foi enviado,pt,reembolso
+"A devolução foi concluída, falta só vocês liberarem o dinheiro",pt,reembolso
+Cadê o reembolso que vocês prometeram?,pt,reembolso
+Mandei o item de volta e estou sem o dinheiro,pt,reembolso
+O crédito da devolução ainda não entrou,pt,reembolso
+Em quantos dias o estorno aparece no cartão?,pt,reembolso
+Fui reembolsado com o valor errado,pt,reembolso
+Vocês podem devolver o que paguei?,pt,reembolso
+O reembolso foi negado e não entendi o motivo,pt,reembolso
+"Recebi vale-compra, mas quero o valor em dinheiro",pt,reembolso
+Preciso do comprovante do estorno para mostrar ao banco,pt,reembolso
+"O pacote de devolução já chegou aí, quando recebo?",pt,reembolso
+Devolvi dois itens e só um foi ressarcido,pt,reembolso
+Vou receber o frete de volta também?,pt,reembolso
+O dinheiro voltou para um cartão que já cancelei,pt,reembolso
+Quero a restituição total do que gastei,pt,reembolso
+Meu reembolso sumiu do aplicativo,pt,reembolso
+I returned the item ten days ago and still have no refund,en,reembolso
+I want my money back,en,reembolso
+How long does a refund take to show on my card?,en,reembolso
+I only got part of the amount refunded,en,reembolso
+The seller approved my refund but nothing happened,en,reembolso
+My bank says there is no refund under my name,en,reembolso
+Can I get the refund to my bank account instead of store credit?,en,reembolso
+You promised my money back within five business days,en,reembolso
+Where is the refund you promised me?,en,reembolso
+I shipped the item back and I'm still waiting for the money,en,reembolso
+My refund was denied and I don't understand why,en,reembolso
+You refunded the wrong amount,en,reembolso
+Will I be refunded for shipping too?,en,reembolso
+The refund went to a card I no longer have,en,reembolso
+I returned two items but only one was refunded,en,reembolso
+Please send me proof of the refund,en,reembolso
+já passou do dia combinado e o motoboy não apareceu,pt,entrega
+"O site mostra que saiu para entrega desde ontem cedo, sumiu?",pt,entrega
+Moro em condomínio e a portaria não recebeu nada de vocês,pt,entrega
+queria saber em que cidade minha encomenda está,pt,entrega
+"Still waiting for my parcel, any news?",en,entrega
+The driver never rang my doorbell,en,entrega
+cadê o meu dinheiro? já mandei o tênis de volta,pt,reembolso
+"A loja aceitou a devolução, agora falta o estorno",pt,reembolso
+Será que o valor volta na próxima fatura?,pt,reembolso
+Estou aguardando o ressarcimento desde o mês passado,pt,reembolso
+When will the refund hit my account?,en,reembolso
+I sent the shoes back and never got paid back,en,reembolso
+A cafeteira vaza água por baixo,pt,produto_defeito
+comprei azul e mandaram verde,pt,produto_defeito
+o controle remoto não responde nem com pilha nova,pt,produto_defeito
+Chegou amassado e com a tampa quebrada,pt,produto_defeito
+The zipper broke the first time I used it,en,produto_defeito
+This is not the model I ordered,en,produto_defeito
+o app diz que meu usuário não existe,pt,conta_acesso
+mudei de número e não consigo mais receber o código,pt,conta_acesso
+Tem gente usando meu perfil para comprar,pt,conta_acesso
+Preciso redefinir a senha mas não lembro o e-mail,pt,conta_acesso
+I'm locked out and support code never comes,en,conta_acesso
+Please update the phone number on my profile,en,conta_acesso
+debitou da conta e o site fala que não paguei,pt,pagamento
+tem como dividir no crédito sem juros?,pt,pagamento
+"A compra não passa, testei três cartões",pt,pagamento
+Preciso da nota para a empresa me pagar de volta,pt,pagamento
+Your site rejects every card I try,en,pagamento
+Why did I get two charges this month?,en,pagamento
+"mudei de ideia, não precisa mais mandar",pt,cancelamento
+Quero parar de pagar o plano mensal,pt,cancelamento
+"foi sem querer, podem anular essa compra?",pt,cancelamento
+"O prazo é longo demais, prefiro desistir",pt,cancelamento
+"I don't need it anymore, please stop the order",en,cancelamento
+How do I end my subscription?,en,cancelamento

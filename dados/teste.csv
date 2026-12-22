@@ -1,0 +1,61 @@
+mensagem,idioma,categoria
+"Oi, tudo bem? Fiz uma compra dia 3 e o rastreio não anda",pt,entrega
+Ninguém tocou o interfone e marcaram como ausente,pt,entrega
+Será que perderam minha encomenda no caminho?,pt,entrega
+O aniversário é amanhã e o presente não chegou,pt,entrega
+"Mudei de casa, como atualizo o endereço do envio?",pt,entrega
+Entregaram na loja ao lado e eles não acham a caixa,pt,entrega
+Has my package been lost?,en,entrega
+It shipped two weeks ago and there is no update,en,entrega
+"The app says delivered yesterday, but there was nothing at my door",en,entrega
+"I moved last week, can you ship it to my new place?",en,entrega
+Já faz um mês que devolvi a blusa e nada do valor,pt,reembolso
+O estorno veio faltando 30 reais,pt,reembolso
+"Me falaram que o dinheiro voltaria em 7 dias, já são 12",pt,reembolso
+Preferia o valor na conta e não como crédito,pt,reembolso
+"Vocês receberam a caixa de volta na terça, e o meu reembolso?",pt,reembolso
+Até quando posso esperar o ressarcimento?,pt,reembolso
+Still no sign of my refund,en,reembolso
+How will I get my money back if my card expired?,en,reembolso
+"You received my return last week, please release the refund",en,reembolso
+The refund is missing ten dollars,en,reembolso
+A furadeira parou de funcionar no segundo uso,pt,produto_defeito
+Tem uma mancha enorme no vestido,pt,produto_defeito
+Pedi 110V e veio 220V,pt,produto_defeito
+O notebook reinicia sozinho a cada dez minutos,pt,produto_defeito
+A embalagem estava aberta e o creme vazou,pt,produto_defeito
+Montei a mesa e ela fica bamba,pt,produto_defeito
+The lamp flickers and then goes off,en,produto_defeito
+I ordered size 9 and got size 7,en,produto_defeito
+The mug arrived in pieces,en,produto_defeito
+My new keyboard types the wrong letters,en,produto_defeito
+Digito a senha certa e volta para a tela inicial,pt,conta_acesso
+"Estou sem acesso ao e-mail antigo, como entro?",pt,conta_acesso
+Recebi um alerta de login em outro estado,pt,conta_acesso
+Quero corrigir meu sobrenome no cadastro,pt,conta_acesso
+Bloquearam meu usuário depois de três tentativas,pt,conta_acesso
+Como faço para encerrar minha conta de vez?,pt,conta_acesso
+I can't sign in after the update,en,conta_acesso
+Someone else is using my account,en,conta_acesso
+How can I change my phone number?,en,conta_acesso
+The code expires before I can type it,en,conta_acesso
+O débito foi feito duas vezes no meu banco,pt,pagamento
+Consigo pagar com boleto e cartão juntos?,pt,pagamento
+"O Pix deu certo, mas o site pede para pagar de novo",pt,pagamento
+A parcela deste mês veio mais cara,pt,pagamento
+Meu cupom de primeira compra dá inválido,pt,pagamento
+Onde baixo a nota fiscal?,pt,pagamento
+My payment keeps failing at checkout,en,pagamento
+Why was I billed for something I didn't buy?,en,pagamento
+Where can I download my invoice?,en,pagamento
+Do you accept PayPal?,en,pagamento
+"Não quero mais, pode cancelar por favor",pt,cancelamento
+"Minha esposa já tinha comprado igual, cancela o meu",pt,cancelamento
+Me arrependi da compra que fiz agora há pouco,pt,cancelamento
+Quero sair do plano anual,pt,cancelamento
+"Ainda está separando o pedido, consigo cancelar?",pt,cancelamento
+Cancelaram meu pedido e ninguém explicou,pt,cancelamento
+"Please stop my order, I found it cheaper",en,cancelamento
+I want to unsubscribe from the monthly plan,en,cancelamento
+I placed this order by mistake,en,cancelamento
+Is it too late to cancel?,en,cancelamento

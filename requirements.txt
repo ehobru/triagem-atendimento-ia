@@ -1,0 +1,5 @@
+pandas>=2.2
+scikit-learn>=1.5,<1.10
+streamlit>=1.40
+anthropic>=0.40   # opcional, só para a resposta com IA
+pytest>=8.0       # só para os testes
